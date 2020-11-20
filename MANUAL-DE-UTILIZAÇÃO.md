@@ -1,0 +1,3 @@
+A utilização deste COUNTDOWN é muito simples, todos os ajustes são feitos na própria página do projeto, que pode ser acessada em:
+[BRASAP - CRIE SEU COUNTDOW](https://countdown.brasap.com.br/index.php?time=2020-11-20T23%3A59%3A59&width=300&height=115&boxc=%23000000&fontc=%23ffffff&fonts=60&xoff=1&loff=70&doff=0.5&hoff=3.2&moff=5.4&soff=7.8)
+Os ajustes podem ser feitos diretamente pelo painel, que já vai gerar o link do seu countdow para ser usado onde você quiser.
